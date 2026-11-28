@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>async</title>
+</head>
+<body>
+    <h1>setInterval function</h1>
+     <button id="start">START</button>
+    <button id="stop">STOP</button>
+</body>
+
+<script>
+
+// const sayStr = function(str){
+//    console.log(str, Date.now());
+// };
+
+// const stopHi = setInterval(sayStr,1000,"hi") // we are giving reference of function and last third parameter is str we can as a parameter
+// clearInterval(stopHi)
+
+
+// setInterval(function(){
+//    console.slog("priya");
+// },1000)
+
+
+
+let intervalId;
+
+document.querySelector('#start').addEventListener('click', function() {
+    intervalId = setInterval(function() {
+        console.log("priyanka", Date.now());
+    }, 1000);
+});
+
+document.querySelector('#stop').addEventListener('click', function() {
+    clearInterval(intervalId);
+    intervalId = null ;
+});
+
+
+
+</script>
+</html>
