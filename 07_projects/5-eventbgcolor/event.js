@@ -1,19 +1,3 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>async</title>
-</head>
-<body>
-    <h1>Start should change background color everytime and by stop it should stop changing</h1>
-     <button id="start">START</button>
-    <button id="stop">STOP</button>
-</body>
-
-<script>
-
 const randomColor = function(){
     const hex = "0123456789ABCDEF" ;
     let color = "#"
@@ -36,7 +20,3 @@ document.querySelector('#stop').addEventListener('click', function() {
     intervalId = null ;
 });
 
-
-
-</script>
-</html>
