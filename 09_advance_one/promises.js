@@ -1,3 +1,22 @@
+
+//Create a Promise that resolves with the message "Login Successful" 
+// and display it using .then().
+
+const newPromise = new Promise(function(resolve , reject){
+    setTimeout(function(){
+// resolve("Login Successfully");
+reject("Login Failed");
+    },1000)
+})
+newPromise
+.then((result) => {
+        console.log(result);
+    })
+    .catch((error) => {
+        console.log(error);
+    });
+
+
 //promise
 new Promise(function(resolve,reject){
     //Do an async task
@@ -80,8 +99,11 @@ consumepromiseThree()
 // }
 // getallUsers()
 
+//The fetch() method is provided fetch API a web API is JavaScript's built-in, promise-based interface for making asynchronous HTTP requests to servers. 
+// It replaces the older XMLHttpRequest object with a cleaner syntax supported natively in all modern browsers and Node.js (v18+).
 
 //using fetch() with then and catch
+
 fetch('https://jsonplaceholder.typicode.com/users')
 .then( (response) => {
     return response.json()
@@ -93,22 +115,4 @@ fetch('https://jsonplaceholder.typicode.com/users')
     console.log(error);
 
 })
-
-
-//Create a Promise that resolves with the message "Login Successful" 
-// and display it using .then().
-
-const newPromise = new Promise(function(resolve , reject){
-    setTimeout(function(){
-// resolve("Login Successfully");
-reject("Login Failed");
-    },1000)
-})
-newPromise
-.then((result) => {
-        console.log(result);
-    })
-    .catch((error) => {
-        console.log(error);
-    });
 
